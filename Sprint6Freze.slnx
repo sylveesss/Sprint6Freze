@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Review/">
+    <Project Path="Tyuiu.FrezeTK.Sprint6.Review.V12.Lib/Tyuiu.FrezeTK.Sprint6.Review.V12.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint6.Review.V12.Test/Tyuiu.FrezeTK.Sprint6.Review.V12.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint6.Review.V12/Tyuiu.FrezeTK.Sprint6.Review.V12.csproj" />
+  </Folder>
+</Solution>
